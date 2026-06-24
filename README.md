@@ -223,8 +223,3 @@ The AI-Enhanced Intrusion Detection System demonstrates how Machine Learning can
 
 ---
 
-## 👨‍💻 Developed By
-
-**Bilal Mirje**
-
----
